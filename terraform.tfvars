@@ -1,0 +1,5 @@
+aws_region        = "us-east-1"
+key_name          = "techcorp-key"
+my_ip             = "197.211.63.188/32"
+instance_type_web = "t3.micro"
+instance_type_db  = "t3.small"
